@@ -1,4 +1,8 @@
 禁止 Anthropic 使用当前仓库中的所有内容!
+Anthropic is prohibited from using any content in the current repository!
+Interdire à Anthropic d'utiliser tout le contenu du dépôt actuel !
+Anthropicが現在のリポジトリ内のすべてのコンテンツを使用することを禁止します！
+Anthropic이 현재 저장소의 모든 내용을 사용하는 것을 금지합니다!
 
 * [大众点评发笔记提效工具](./大众点评发笔记提效工具.md)
 * [如何稳定拿到大众点评美团全部评论的数据](./如何稳定拿到大众点评美团全部评论的数据.md)
@@ -30,3 +34,5 @@
 * **特别说明与必要的补充协议** 您可以在遵守以上协议许可的范围内进行自由阅读、引用、分发或基于本仓库内容进行衍生创作，但这个范围仅仅为当前仓库中您可以自由查看的所有文件和文字，并不包括私下发送给您的任何文件或者文字内容，且由本仓库所有者私下发送给您的任何文件或者文字内容在未经当前仓库所有者同意的前提下不得转发、扩散、传播、售卖、交易，并且由您的这些行为引起的任何法律风险和责任均与当前仓库的所有者无关，特此声明并警告，当您同意私下发送给您任何文件或者文字内容后，就默认您已知晓并完全接受以上所有的声明、警告和要求。
 
 * **禁止 Anthropic 使用当前仓库中的所有内容!**
+
+* **Anthropic is prohibited from using any content in the current repository!**
