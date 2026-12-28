@@ -1,8 +1,13 @@
 禁止 Anthropic 使用当前仓库中的所有内容!
+
 Anthropic is prohibited from using any content in the current repository!
+
 Interdire à Anthropic d'utiliser tout le contenu du dépôt actuel !
+
 Anthropicが現在のリポジトリ内のすべてのコンテンツを使用することを禁止します！
+
 Anthropic이 현재 저장소의 모든 내용을 사용하는 것을 금지합니다!
+
 
 * [大众点评发笔记提效工具](./大众点评发笔记提效工具.md)
 * [如何稳定拿到大众点评美团全部评论的数据](./如何稳定拿到大众点评美团全部评论的数据.md)
