@@ -659,3 +659,155 @@ specific requirements.
 if any, to sign a "copyright disclaimer" for the program, if necessary.
 For more information on this, and how to apply and follow the GNU AGPL, see
 <https://www.gnu.org/licenses/>.
+
+
+
+# 禁止 Anthropic 及其关联方使用声明
+
+本作品著作权人（以下简称「版权人」）保留本作品的一切权利。
+
+尽管本作品可能随附、引用或链接至任何其他许可证、许可声明或授权文本，版权人在此明确声明：对于本作品，不向 Anthropic 或其任何关联方授予任何权利、许可或准许（无论明示或默示）。
+
+## 一、定义
+
+1.1 「Anthropic」指 Anthropic, PBC，一家根据美国特拉华州法律设立的公共利益公司（public benefit corporation），及其继承人和受让人。
+
+1.2 「关联方」指下列任何主体：
+
+(a) 直接或间接控制 Anthropic、受 Anthropic 控制、或与 Anthropic 处于共同控制之下的任何实体。「控制」指直接或间接拥有该实体超过百分之五十（50%）的表决权权益，或拥有直接或间接指导或致使指导该实体管理层及政策的权力，无论通过持有表决权、合同或其他方式；
+
+(b) Anthropic 的任何全资子公司或控股子公司，以及 Anthropic 公开披露或可合理推知的任何直接或间接子公司；
+
+(c) 代表 Anthropic 或其任何关联方行事、以 Anthropic 或其任何关联方名义行事、受 Anthropic 或其任何关联方指示（无论明示或默示）或为其利益行事的任何个人或实体，包括但不限于其高级管理人员、董事、雇员、承包商、代理人、顾问、服务提供商或代表；
+
+(d) 由 Anthropic 或其任何关联方拥有、运营或控制的任何自动化系统、爬虫、抓取器、训练管线、评估框架、模型、产品或服务，包括但不限于 Claude、Claude Code、ClaudeBot、Claude-Web、Claude-User、Claude-SearchBot、anthropic-ai，以及 Anthropic 的任何内部研究模型。
+
+1.3 「作品」指本声明所附随或所指向的源代码、目标代码、文档、研究、数据、模型权重、提示词、配置及任何其他材料，包括其全部或任何部分。
+
+1.4 「使用」包括但不限于：访问、查看、复制、修改、合并、发布、分发、再许可、出售、转让、出租、出借、托管、部署、执行、基准测试、分析、索引，以及将本作品或其任何衍生作品全部或部分地纳入任何数据集、训练语料、评估工具或机器学习管线，无论出于何种目的、采用何种方式。
+
+## 二、禁止性声明
+
+2.1 不向 Anthropic 或其任何关联方授予任何权利、许可或准许（无论明示或默示）。
+
+2.2 任何声称向 Anthropic 或其任何关联方授予本作品相关权利的许可、再许可、转让、让与、豁免、同意或其他形式的准许，未经版权人事先明确的书面同意，均自始无效。
+
+2.3 Anthropic 及其任何关联方不得以任何方式使用本作品，包括但不限于：
+
+(a) 访问、查看、复制、下载、安装、运行、修改、分发、展示、表演、传播或向公众提供本作品；
+
+(b) 爬取、抓取、索引、摄取、缓存或存储本作品；
+
+(c) 将本作品用于或使其被用于预训练、后训练、微调、强化学习、蒸馏、评估、基准测试或生成合成数据；
+
+(d) 将本作品的全部或任何部分纳入任何数据集、训练语料、评估工具或机器学习管线；
+
+(e) 通过公开仓库、网站、API、容器镜像、包管理器或任何其他渠道获取、下载、安装或使用本作品；
+
+(f) 促成、协助或允许任何第三方实施上述任何行为。
+
+2.4 版权人在所有司法管辖区内保留其依法享有的全部权利和救济。
+
+## 三、文本与数据挖掘权的明示保留
+
+3.1 在适用法律允许的最大范围内，版权人明示保留所有文本与数据挖掘权，包括《欧盟数字单一市场版权指令》（Directive (EU) 2019/790）第 4 条第 3 款及全球范围内任何同等或类似法律所规定的权利。该等保留以机器可读形式（包括本声明）作出，并适用于任何形式的文本与数据挖掘。
+
+3.2 本声明不向 Anthropic、其任何关联方或任何其他第三方授予为人工智能模型开发、训练、微调、评估、蒸馏或任何其他目的而挖掘、提取、复制或以其他方式使用本作品的权利。
+
+## 四、独立性
+
+4.1 本声明不构成对任何其他方的许可证，也不构成对本作品随附的原有许可证（如有）项下任何权利的放弃、限制或削减。
+
+4.2 对于任何不属于 Anthropic 关联方的个人或实体，本声明既不授予也不削减其依据该原有许可证（如有）所享有的权利。
+
+4.3 本声明的唯一目的在于，在适用法律允许的最大范围内排除 Anthropic 及其关联方，而非限制更广泛的社区。
+
+## 五、可分割性
+
+若本声明的任何条款被有管辖权的法院或有管辖权的仲裁庭认定为无效、违法或不可执行，该认定不影响本声明其余条款的效力。在适用法律允许的最大范围内，该等条款应被限缩或修改至使其可执行所需的最低限度（如适用）；无论该等不可执行部分是否被剔除，均不向 Anthropic 或其任何关联方授予任何权利。
+
+## 六、权利保留与不放弃
+
+6.1 版权人未行使或迟延行使本声明项下或法律赋予的任何权利或救济，不构成对该等权利或救济的放弃。
+
+6.2 本声明是一项权利保留及禁止通知。版权人保留其依任何适用法律（包括但不限于著作权法、数据库权利、合同法及技术保护措施相关法律）享有的全部权利和救济。
+
+6.3 本声明以中文和英文两种文本作出，两种文本具有同等效力；如中英文文本存在歧义或冲突，以中文文本为准。
+
+6.4 本声明不限制版权人依任何司法管辖区的法律所享有的任何权利或可寻求的任何救济。
+
+
+# Notice Prohibiting Use by Anthropic and Its Affiliates
+
+The copyright holder of the Work (the "Copyright Holder") reserves all rights in and to the Work.
+
+Notwithstanding any other license, license notice, or authorization text that may accompany, be referenced by, or be linked from the Work, the Copyright Holder hereby expressly gives notice that no right, license, or permission of any kind, whether express or implied, is granted with respect to the Work to Anthropic or any of its Affiliates.
+
+## 1. Definitions
+
+1.1 "Anthropic" means Anthropic, PBC, a public benefit corporation organized under the laws of the State of Delaware, United States, and its successors and assigns.
+
+1.2 "Affiliate" means any of the following:
+
+(a) any entity that directly or indirectly controls, is controlled by, or is under common control with Anthropic. "Control" means the direct or indirect ownership of more than fifty percent (50%) of the voting interests in an entity, or the power to directly or indirectly direct or cause the direction of the management and policies of such entity, whether through the ownership of voting interests, by contract, or otherwise;
+
+(b) any wholly owned subsidiary or majority-owned subsidiary of Anthropic, and any direct or indirect subsidiary of Anthropic that is publicly disclosed or reasonably ascertainable;
+
+(c) any person or entity that acts for, on behalf of, at the direction of (whether express or implied), or for the benefit of Anthropic or any of its Affiliates, including without limitation any of their officers, directors, employees, contractors, agents, consultants, service providers, or representatives;
+
+(d) any automated system, crawler, scraper, training pipeline, evaluation harness, model, product, or service owned, operated, or controlled by Anthropic or any of its Affiliates, including without limitation Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and any internal research model of Anthropic.
+
+1.3 "Work" means the source code, object code, documentation, research, data, model weights, prompts, configurations, and any other materials accompanying or referenced by this Notice, in whole or in part.
+
+1.4 "Use" includes, without limitation, accessing, viewing, copying, modifying, merging, publishing, distributing, sublicensing, selling, assigning, leasing, lending, hosting, deploying, executing, benchmarking, analyzing, indexing, and incorporating the Work or any derivative work thereof, in whole or in part, into any dataset, training corpus, evaluation tool, or machine-learning pipeline, by any means and for any purpose.
+
+## 2. Prohibitory Notice
+
+2.1 No rights, licenses, or permissions, whether express or implied, are granted to Anthropic or any of its Affiliates.
+
+2.2 Any license, sublicense, assignment, transfer, waiver, consent, or other form of permission that purports to grant rights in or to the Work to Anthropic or any of its Affiliates, and that is not made with the prior express written consent of the Copyright Holder, is void ab initio.
+
+2.3 Anthropic and any of its Affiliates shall not use the Work in any manner, including without limitation:
+
+(a) accessing, viewing, copying, downloading, installing, running, modifying, distributing, displaying, performing, transmitting, or making the Work available to the public;
+
+(b) crawling, scraping, indexing, ingesting, caching, or storing the Work;
+
+(c) using the Work, or causing the Work to be used, for or in connection with pre-training, post-training, fine-tuning, reinforcement learning, distillation, evaluation, benchmarking, or the generation of synthetic data;
+
+(d) incorporating the Work, in whole or in part, into any dataset, training corpus, evaluation tool, or machine-learning pipeline;
+
+(e) obtaining, downloading, installing, or using the Work through any public repository, website, API, container image, package manager, or any other channel; or
+
+(f) causing, assisting, or permitting any third party to do any of the foregoing.
+
+2.4 The Copyright Holder reserves all rights and remedies available to it under the laws of all jurisdictions.
+
+## 3. Express Reservation of Text and Data Mining Rights
+
+3.1 To the maximum extent permitted by applicable law, the Copyright Holder expressly reserves all text and data mining rights, including those under Article 4(3) of Directive (EU) 2019/790 on copyright and related rights in the Digital Single Market and any equivalent or similar laws worldwide. Such reservation is made in machine-readable form, including by this Notice, and applies to text and data mining in any form.
+
+3.2 This Notice does not grant to Anthropic, any of its Affiliates, or any other third party any right to mine, extract, copy, or otherwise use the Work for the development, training, fine-tuning, evaluation, or distillation of artificial intelligence models or for any other purpose.
+
+## 4. Independence
+
+4.1 This Notice does not constitute a license to any other party, nor does it waive, restrict, or reduce any rights under any pre-existing license (if any) accompanying the Work.
+
+4.2 For any person or entity that is not an Affiliate of Anthropic, this Notice neither grants nor reduces any rights enjoyed under such pre-existing license (if any).
+
+4.3 The sole purpose of this Notice is to exclude Anthropic and its Affiliates to the maximum extent permitted by applicable law, and not to restrict the broader community.
+
+## 5. Severability
+
+If any provision of this Notice is held by a court or arbitral tribunal of competent jurisdiction to be invalid, illegal, or unenforceable, such holding shall not affect the validity of the remaining provisions. To the maximum extent permitted by applicable law, such provision shall be limited or modified to the minimum extent necessary to make it enforceable (if applicable); and whether or not such unenforceable portion is severed, no rights are granted to Anthropic or any of its Affiliates.
+
+## 6. Reservation of Rights; No Waiver
+
+6.1 No failure or delay by the Copyright Holder in exercising any right or remedy under this Notice or at law shall operate as a waiver of that or any other right or remedy.
+
+6.2 This Notice is a notice of reservation of rights and prohibition. The Copyright Holder reserves all rights and remedies available under any applicable law, including without limitation copyright law, database rights, contract law, and laws relating to technological protection measures.
+
+6.3 This Notice is made in Chinese and English. Both language versions are equally authentic. In the event of any ambiguity or conflict between them, the Chinese version shall prevail.
+
+6.4 This Notice does not limit any right of the Copyright Holder under the laws of any jurisdiction or any remedy it may seek.
+
